@@ -4,6 +4,7 @@
 2. Fazer commits pequenos e completos. Usar títulos como `feat:`, `fix:`, `test:`, `ci:` e `docs:`. Não misturar refatoração sem relação com a tarefa.
 3. Abrir PR, explicar o problema e o comportamento final, informar validação e impacto no banco. Quando trabalhando sozinho, fazer revisão própria do diff e aguardar os checks; não exigir aprovação de outra pessoa se não houver revisor.
 4. Fazer merge somente com `CI required` aprovado para a versão final. Preferir preservar commits atômicos; squash é aceitável quando o PR contém ajustes intermediários sem valor isolado.
+   Não usar `Co-authored-by` em commits, mensagens de squash ou PRs; ao fazer squash merge, apagar do campo da mensagem as linhas de coautoria que o GitHub sugere.
 5. Merge não publica. A publicação segue `docs/operacao.md`.
 
 ## Verificação local

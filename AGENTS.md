@@ -4,6 +4,7 @@ Leia `docs/devops.md`, `docs/arquitetura-piloto.md` e a tarefa antes de alterar 
 
 - Arquitetura adotada: React + Laravel + PostgreSQL. Piloto e demonstração são builds separados; não reintroduzir armazenamento ou login demonstrativo no piloto.
 - Trabalhar em branch curta por tarefa, partindo da base correta e preservando alterações existentes. Usar PR e commits com uma responsabilidade clara. Não publicar diretamente na main.
+- Não usar `Co-authored-by` em commits, mensagens de squash ou PRs; ao fazer squash merge, apagar do campo da mensagem as linhas de coautoria que o GitHub sugere.
 - Executar as verificações adequadas de `CONTRIBUTING.md`. Não declarar CI remota aprovada apenas por testes locais.
 - Manter `CI required` estável: testes de frontend, backend e workflows são obrigatórios. Não usar filtros de caminho que deixem o check obrigatório pendente, nem transformar falha em sucesso para liberar merge.
 - Nunca usar dados reais, segredos de produção ou banco do piloto na CI. Não registrar credenciais, tokens ou textos de alunos em logs ou artefatos.
